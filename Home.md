@@ -116,10 +116,37 @@ Sl. No.|Components/Parts used|Mechanisms/Working principal identified|Links
 
 6. There are many solutions available for the given need statement, few are listed below
 
-     ![6](https://user-images.githubusercontent.com/42631666/46343565-d0128b80-c65b-11e8-934c-cff11f9bc7a9.PNG)
-      
+![6](https://user-images.githubusercontent.com/42631666/46343565-d0128b80-c65b-11e8-934c-cff11f9bc7a9.PNG)
 figure 1 thermobaric rocket launcher
-It is Russian lethal thermobaric rocket launcher. It can launch 24 missiles at a time it is autonomous all-terrain movable Army tanker with the maximum range of about 5000 meters 
+
+It is Russian lethal thermobaric rocket launcher. It can launch 24 missiles at a time it is autonomous all-terrain movable Army tanker with the maximum range of about 5000 meters.
+
+
+![namica](https://user-images.githubusercontent.com/42631666/46343954-2207e100-c65d-11e8-8aa9-256d4ddc76ff.PNG)
+Figure-2 NAMICA-1
+
+It is Indian Army tanker named as NAMICA-1. It is automatic integrated fire detection and has a suppression system. Advanced land navigation system and remotely controlled and can launch 6 Missile continuously.
+
+
+![smerch](https://user-images.githubusercontent.com/42631666/46343973-33e98400-c65d-11e8-978e-01a760bf7073.PNG)
+Figure 3 SMERCH-M 9A52-2
+
+This is Russian made SMERCH-M 9A52-2.It is equipped with automated fire-control system, which can function automatically or under manual control. It can launch 12 missiles at a time. It can be used on any terrain. It weighs 43,700kg. It is declared as most efficient tanker.
+ 
+
+
+Sl. no.|Component|Price
+-------|---------|-----
+1.|Caterpillar tracks|2,89,00,000|
+2.|Internal combustion engine|1,16,68,434|
+3.|Hull|84,64,200|
+4.|Turret|2,39,00,000|
+5.|Armor|1,41,070|
+6.|Missiles|98,868,000|
+||Total|	17,19,41,704|
+
+
+
 
 
 
