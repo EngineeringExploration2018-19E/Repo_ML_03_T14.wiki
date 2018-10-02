@@ -69,7 +69,7 @@ The design is of full body metal,it is a full RC motion nerf tank,it is powered 
 ![4](https://user-images.githubusercontent.com/42631666/46336455-7bb1e080-c648-11e8-9abd-3f558bca252f.PNG)
 Figure 3 INFRARED FIGHTING TANK
 
-This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts, and electric modules. They are controlled with the 2.4G wireless joystick. In this the IR acts as the mode of communication between the user and the tanker, using IR is the unique method for communication between user and machine.
+This project is to make two infrared fighting tanks with Starter Robot Kits, some mechanical parts, and electric modules. They are controlled with the 2.4G wireless joystick. In this, the IR acts as the mode of communication between the user and the tanker, using IR is the unique method for communication between user and machine.
 
 
 PITANK - A WEB CONTROLLED TANK WITH CANNON AND LIVE VIDEO STREAM.
@@ -97,22 +97,31 @@ DC motor: Working principle of a DC motor. A motor is an electrical machine whic
 
 Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
 
-Solar cell: When light reaches the p-n junction, the light photons can easily enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
+Solar cell: When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
 
 Wifi adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
 
-Servo motor: A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
+Servo motor: A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
 
 Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
 
 Sl. No.|Components/Parts used|Mechanisms/Working principal identified|Links 
 -------|---------------------|---------------------------------------|-----
-1.|Arduino Wi-Fi adapter(Electronic)|Arduino:-The arduino board is a microcontroler     Wi-Fi - Adapter: Wi-Fi is a high speed internet connection and network connection without use of any cables or wires.|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|  
-||Motors,Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
+1.|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller     Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|  
+||Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
 2.|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.instructables.com/id/Infrared-Fighting-Tank/|
 ||Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision||
 3.|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/|
 ||180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires. ||
 
-6. There are many solution available for the given need statement, few are listed below
+6. There are many solutions available for the given need statement, few are listed below
+
+     ![6](https://user-images.githubusercontent.com/42631666/46343565-d0128b80-c65b-11e8-934c-cff11f9bc7a9.PNG)
+      
+figure 1 thermobaric rocket launcher
+It is Russian lethal thermobaric rocket launcher. It can launch 24 missiles at a time it is autonomous all-terrain movable Army tanker with the maximum range of about 5000 meters 
+
+
+
+
 
