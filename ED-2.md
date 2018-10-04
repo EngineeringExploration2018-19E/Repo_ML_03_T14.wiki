@@ -27,10 +27,13 @@ Inputs|Outputs
 |2.Ping pong ball as missile|2.Missile|
 |3.Movement of launcher and arm|3. Forward, backward, right, left, up, down, rotation in 360 degrees |
 
+Black box- ![black box](https://user-images.githubusercontent.com/42631666/46480956-e3feee80-c80f-11e8-847e-95ae076a739e.PNG)
+
 Task 2.5: Write the glass box representation of the above system
 
+![glass box](https://user-images.githubusercontent.com/42631666/46480991-fb3ddc00-c80f-11e8-9437-28dcadc4fe49.PNG)
 
-Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means)
+Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use the internet to explore means)
 
 Function|Mean1|Mean2|Mean3|Mean4
 --------|-----|-----|-----|-----
@@ -38,7 +41,7 @@ Function|Mean1|Mean2|Mean3|Mean4
 |2.launching projectile|Bottom spinning wheel|DC motor|Delt drive|Legs|
 |3.control|RF modules|IR transmitter and receiver|Wi-Fi|Bluetooth| 
 
-Task 2.7: In the above table draw the selection path showing the conceptsDraw the four conceptual models below.
+Task 2.7: In the above table draw the selection path showing the ConceptDraw the four conceptual models below.
 Concept 1
 Concept 2
 Concept 3
