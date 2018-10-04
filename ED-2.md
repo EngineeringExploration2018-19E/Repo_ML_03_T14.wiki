@@ -31,7 +31,7 @@ Black box- ![black box](https://user-images.githubusercontent.com/42631666/46480
 
 Task 2.5: Write the glass box representation of the above system
 
-![glass box](https://user-images.githubusercontent.com/42631666/46480991-fb3ddc00-c80f-11e8-9437-28dcadc4fe49.PNG)
+![glass box](https://user-images.githubusercontent.com/42631666/46481430-047b7880-c811-11e8-889c-54dc121120e6.PNG)
 
 Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use the internet to explore means)
 
