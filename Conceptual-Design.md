@@ -42,10 +42,22 @@ Function|Mean1|Mean2|Mean3|Mean4
 |3.control|RF modules|IR transmitter and receiver|Wi-Fi|Bluetooth| 
 
 Task 2.7: In the above table draw the selection path showing the ConceptDraw the four conceptual models below.
-Concept 1
-Concept 2
-Concept 3
-Concept 4
+
+### Concept 1
+
+![cd-1](https://user-images.githubusercontent.com/42631666/47499421-880f0f00-d87d-11e8-85ff-b249f92e0d43.jpg)
+
+### Concept 2
+
+![cd-2](https://user-images.githubusercontent.com/42631666/47499449-9b21df00-d87d-11e8-8917-e35ebcb5d736.jpg)
+
+### Concept 3
+
+![cd-3](https://user-images.githubusercontent.com/42631666/47499485-af65dc00-d87d-11e8-963e-2490b4bb49b1.jpg)
+
+### Concept 4
+
+![cd-4](https://user-images.githubusercontent.com/42631666/47499508-c3114280-d87d-11e8-912e-c8c9e22f9613.jpg)
   
 
 
