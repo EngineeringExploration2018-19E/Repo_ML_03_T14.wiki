@@ -45,7 +45,7 @@ Task 2.7: In the above table draw the selection path showing the ConceptDraw the
 
 ### Concept 1
 
-![cd-1](https://user-images.githubusercontent.com/42631666/47499421-880f0f00-d87d-11e8-85ff-b249f92e0d43.jpg)
+![cd-1 e](https://user-images.githubusercontent.com/42631666/47500074-631b9b80-d87f-11e8-8e5e-60191fb9f6a6.PNG)
 
 ### Concept 2
 
@@ -53,7 +53,7 @@ Task 2.7: In the above table draw the selection path showing the ConceptDraw the
 
 ### Concept 3
 
-![cd-3](https://user-images.githubusercontent.com/42631666/47499485-af65dc00-d87d-11e8-963e-2490b4bb49b1.jpg)
+![cd-3 e](https://user-images.githubusercontent.com/42631666/47500023-3ebfbf00-d87f-11e8-9107-8f5a1b9d2875.PNG)
 
 ### Concept 4
 
