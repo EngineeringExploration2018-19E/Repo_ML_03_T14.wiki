@@ -7,3 +7,5 @@ a)
 
 
 3. ## BoM(Bill of Materials)
+
+![bom](https://user-images.githubusercontent.com/42631666/49589455-75fdb180-f98f-11e8-9170-6b6c349ea88c.PNG)
