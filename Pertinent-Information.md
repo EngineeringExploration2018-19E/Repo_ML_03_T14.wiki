@@ -1,5 +1,5 @@
  # Need statement: 
-Indian army is looking for an autonomous missile launching tanker. The tanker should be all-terrain movable. Wireless controlled and is supposed to launch at least 4 missiles continuously         
+Indian army is looking for an autonomous missile launching tanker. Wireless controlled and is supposed to launch at least 4 missiles.        
 Pertinent information.
  
 # Pertinent information
