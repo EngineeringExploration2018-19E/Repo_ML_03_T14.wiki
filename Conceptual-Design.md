@@ -1,6 +1,6 @@
 Task 2.1: For the chosen need statement, write the problem definition 
 
-Design a missile launcher such that it should hit the predefined target which is automated and the launching tank should travel in all terrain where the length of the missile launching should be less than the size of a laptop and could be lift-able by an average person. Minimum range of the missile should be 7 feet, 4 missiles [ping pong balls] should be launched once such that the reloading time should be less than 2 minutes and a minimum of 20 launchers could carry. Working duration of missile launching tank should be a minimum of 3 hours once when fully charged and it should be a rechargeable battery where the overall cost of the missile launcher should not exceed Rs.4000/-.
+Design a missile launcher such that it should hit the predefined target which is automated and the where the length of the missile launching should be less than the size of a laptop and could be lift-able by an average person. Minimum range of the missile should be 7 feet, 4 missiles [ping pong balls] should be launched once such that the reloading time should be less than 2 minutes and a minimum of 20 launchers could carry. Working duration of missile launching tank should be a minimum of 3 hours once when fully charged and it should be a rechargeable battery where the overall cost of the missile launcher should not exceed Rs.4000/-.
 
 Task 2.2: Write Use case diagram to represent the above system.
 
