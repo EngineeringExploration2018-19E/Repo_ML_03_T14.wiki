@@ -12,12 +12,8 @@ User initiation|•Start the device.|
 ||•Connect to the network.|
 |2. User-case  Loading projectile|•	Check the no. of missiles present|
 ||•	Missile is loaded|
-||•Confirmation of loading|
-||•Aims to hit the target|
-||•Lock the target|
 |3.User-case|•controlling the speed of the launcher|
 ||•movable in all directions(left-right )|
-||•rotate in 360 degrees |
 
 Task 2.4: List the inputs, outputs of the system and represent the black box model 
 
@@ -25,7 +21,7 @@ Inputs|Outputs
 ------|-------
 |1.Electrical energy|1.Mechanical energy|
 |2.Ping pong ball as missile|2.Missile|
-|3.Movement of launcher and arm|3. Forward, backward, right, left, up, down, rotation in 360 degrees |
+|3.Movement of launcher|3. Forward, backward, right, left, launch |
 
 Black box- ![black box](https://user-images.githubusercontent.com/42631666/46480956-e3feee80-c80f-11e8-847e-95ae076a739e.PNG)
 
